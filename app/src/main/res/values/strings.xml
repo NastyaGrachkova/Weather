@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Weather</string>
+    <string name="choose_city">Выберите город:</string>
+    <string name="moscow">Москва</string>
+    <string name="spb">Санкт-Петербург</string>
+    <string name="kazan">Казань</string>
+    <string name="nn">Нижний Новгород</string>
+    <string name="sochi">Сочи</string>
+    <string name="choose_period">Выберите период:</string>
+    <string name="now">Сейчас</string>
+    <string name="today">На сегодня</string>
+    <string name="tomorrow">На завтра</string>
+    <string name="three_days">На 3 дня</string>
+    <string name="ten_days">На 10 дней</string>
+    <string name="month">На месяц</string>
+    <string name="btn_start">Запустить</string>
+</resources>
